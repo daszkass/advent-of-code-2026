@@ -1,1 +1,1 @@
-import "./day-1/solution.ts"
+import "./day-2/solution.ts"
